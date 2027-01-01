@@ -1,0 +1,48 @@
+index.html.
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torishi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <h1>💜 Torishi</h1>
+    <p class="online">🟢 SilvaniaCampis</p>
+
+    <nav>
+      <button onclick="abrir('Início')">🏠 Início</button>
+      <button onclick="abrir('Explorar Comunidades')">🌐 Explorar Comunidades</button>
+      <button onclick="abrir('Amigos')">👥 Amigos</button>
+      <button onclick="abrir('Mensagens')">💬 Mensagens</button>
+      <button onclick="abrir('Notificações')">🔔 Notificações</button>
+      <button onclick="abrir('Chamadas de Voz')">📞 Chamadas de Voz</button>
+      <button onclick="abrir('Salvos')">📌 Salvos</button>
+      <button onclick="abrir('Favoritos')">⭐ Favoritos</button>
+    </nav>
+
+    <h3>Minhas Comunidades</h3>
+    <button onclick="abrir('Comunidade Cristã')">✝️ Comunidade Cristã</button>
+
+    <div class="bottom">
+      <button onclick="tema()">🌙 Modo Escuro</button>
+      <button onclick="abrir('Perfil')">👤 Meu Perfil</button>
+    </div>
+  </aside>
+
+  <main>
+    <header id="titulo">Início</header>
+    <section id="conteudo">
+      <h2>Bem-vindo ao Torishi!</h2>
+      <p>Conecte • Converse • Faça parte</p>
+    </section>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
